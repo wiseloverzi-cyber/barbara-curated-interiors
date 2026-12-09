@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project conventions
+- Shared studio navigation and footer live around Outlet in the root route so every page stays consistent.
+- Portfolio and services use client-safe curated illustrative data in src/lib/studio.ts until real studio content is supplied.
+- Consultation writes go through a validated server function using insert-only public access; private requests are never publicly readable.
+- Use semantic warm-neutral design tokens in src/styles.css; imagery is referenced through CDN asset pointers.

@@ -1,23 +1,14 @@
-import { createFileRoute } from "@tanstack/react-router";
-
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
-export const Route = createFileRoute("/")({
-  component: Index,
-});
-
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
+import { createFileRoute, Link } from '@tanstack/react-router';
+import { ArrowUpRight, ArrowDown, Sparkles, Gem, Heart, Ruler, Check, Star } from 'lucide-react';
+import { images, services, pageHead } from '@/lib/studio';
+import { ConsultationCTA, ProjectGallery, TextLink } from '@/components/studio';
+export const Route = createFileRoute('/')({ head: () => pageHead('Timeless Interiors', 'Beautiful, functional, and inspiring interiors that reflect your personality and lifestyle.'), component: Index });
 function Index() {
-  return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
-  );
+ return <main><section className="home-hero"><img className="hero-image" src={images.living} alt="A sunlit luxury living room with sculptural furniture and natural materials" width={1792} height={1008} fetchPriority="high"/><div className="hero-shade"/><div className="hero-content"><span className="eyebrow"><span className="small-line"/> THOUGHTFULLY DESIGNED. BEAUTIFULLY LIVED.</span><h1>Transforming Spaces<br/>Into <em>Timeless</em><br/>Experiences.</h1><p>We create beautiful, functional, and inspiring interiors<br className="desktop-break"/> that reflect your personality and lifestyle.</p><div className="hero-actions"><Link to="/portfolio" className="button button-cream">Explore Our Projects <ArrowUpRight size={17}/></Link><Link to="/consultation" className="button button-outline">Book a Consultation <ArrowUpRight size={17}/></Link></div></div><div className="hero-bottom"><a href="#our-story" className="scroll-link"><span className="scroll-circle"><ArrowDown size={15}/></span> SCROLL TO DISCOVER</a><span>DESIGNED WITH INTENTION. MADE FOR LIVING.</span></div><div className="hero-index">01 <span>/ 03</span><i/></div></section>
+ <div className="design-strip"><span>BEAUTIFUL SPACES. MEANINGFUL EXPERIENCES.</span><span>RESIDENTIAL <i/> COMMERCIAL <i/> INTERIOR STYLING</span></div>
+ <section className="section story-section" id="our-story"><div className="story-image"><img src={images.bedroom} alt="Warm oak and soft linens in an elegantly designed bedroom" width={1152} height={1440} loading="lazy"/><div className="image-label">THE ART OF LIVING WELL</div></div><div className="story-copy"><span className="eyebrow">WELCOME TO BARBARA INTERIOR DECOR</span><h2>More than interiors.<br/><em>A feeling of home.</em></h2><p>We believe the most beautiful spaces are the ones that feel uniquely yours. Spaces that welcome you, inspire you, and make everyday life a little more extraordinary.</p><p>At Barbara Interior Decor, we bring a thoughtful eye, a passion for quality, and a personal approach to every project. From the first idea to the finishing touch, every detail has a purpose.</p><div className="story-signature">Beautiful by design. Personal by nature.</div><TextLink to="/about">Discover Our Story</TextLink></div></section>
+ <section className="section services-section"><div className="section-heading"><div><span className="eyebrow">WHAT WE DO</span><h2>Considered design.<br/><em>Exceptional spaces.</em></h2></div><div className="heading-aside"><p>From a single room to a complete transformation,<br/>we turn your vision into a beautifully lived reality.</p><TextLink to="/services">Explore All Services</TextLink></div></div><div className="service-grid">{services.slice(0, 3).map((s,i) => <article className="service-card" key={s.title}><Link to="/services" hash={`service-${i}`} className="service-image"><img src={s.image} alt={s.title} width={1152} height={1440} loading="lazy"/><span className="service-number">0{i+1}</span></Link><h3>{s.title}</h3><p>{s.description}</p><Link to="/services" hash={`service-${i}`} className="text-link">Learn More <ArrowUpRight size={15}/></Link></article>)}</div><div className="service-extra"><span>AND EVERY DETAIL IN BETWEEN</span><p>Space planning <i/> Furniture & styling <i/> Decoration & finishing <i/> Renovation</p></div></section>
+ <section className="section work-section"><div className="section-heading"><div><span className="eyebrow">OUR SELECTED COLLECTION</span><h2>Spaces that tell <em>a story.</em></h2></div><TextLink to="/portfolio">View All Projects</TextLink></div><ProjectGallery featured/></section>
+ <section className="why-section"><div className="why-intro"><span className="eyebrow">THE BARBARA DIFFERENCE</span><h2>Great design is in<br/><em>the details.</em></h2><p>A personal journey. A considered approach.<br/>A space that feels unmistakably you.</p><TextLink to="/about">Our Design Philosophy</TextLink></div><div className="why-grid">{[{icon:Sparkles,title:'Uniquely yours',text:'Creative designs and customized solutions, inspired by you.'},{icon:Gem,title:'Quality without compromise',text:'Thoughtful materials and meticulous attention to every detail.'},{icon:Ruler,title:'A professional approach',text:'Clear communication and care throughout your design journey.'},{icon:Heart,title:'Your vision, our priority',text:'A customer-focused process that puts your satisfaction first.'}].map(item => <div className="why-item" key={item.title}><item.icon size={25} strokeWidth={1}/><h3>{item.title}</h3><p>{item.text}</p></div>)}</div></section>
+ <section className="section testimonial-section"><span className="eyebrow">KIND WORDS · DEMO TESTIMONIALS</span><h2>A little love for <em>the details.</em></h2><div className="testimonials">{[{name:'Olivia M.',initial:'OM',quote:'“Every detail felt so considered. The result is a home that is not only beautiful, but truly feels like us.”'},{name:'Daniel & Sophie',initial:'DS',quote:'“A thoughtful, inspiring experience from the very first conversation. Our space feels completely transformed.”'},{name:'Amelia R.',initial:'AR',quote:'“The perfect balance of elegance and comfort. We fell in love with our home all over again.”'}].map(t => <article key={t.name}><div className="stars" aria-label="5 out of 5 stars">{Array.from({length:5},(_,i)=><Star key={i} size={12} fill="currentColor"/>)}</div><blockquote>{t.quote}</blockquote><div className="reviewer"><span className="avatar">{t.initial}</span><div><strong>{t.name}</strong><span>Sample client review</span></div><Check size={14}/></div></article>)}</div><p className="demo-note">Sample reviews for demonstration only. Real client stories coming soon.</p></section><ConsultationCTA/></main>;
 }
