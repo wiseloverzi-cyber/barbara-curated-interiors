@@ -36,3 +36,5 @@ use the editor.
 - Use semantic warm-neutral design tokens in src/styles.css; imagery is referenced through CDN asset pointers.
 
 - Keep the official logo and CEO photographs in client-safe brandImages in src/lib/studio.ts; shared header/footer use the same logo to maintain brand consistency.
+
+- Keep official public contact values in studioContact in src/lib/studio.ts and reuse ContactDetails/ContactActions so all pages stay consistent.

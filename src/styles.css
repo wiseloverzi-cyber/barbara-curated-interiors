@@ -344,3 +344,30 @@ blockquote { font-family: var(--font-serif); font-size: 24px; line-height: 1.4; 
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 
 @media (max-width:700px) { .brand-logo img { width:70px; height:70px; } .footer-top .brand-logo img { width:120px; height:120px; } }
+
+/* Official studio contact information reuses the established design tokens. */
+.studio-contact { display:flex; flex-wrap:wrap; gap:12px 24px; font-style:normal; font-size:12px; line-height:1.6; }
+.studio-contact a { display:inline-flex; align-items:center; gap:8px; min-height:44px; min-width:0; }
+.studio-contact a span { overflow-wrap:anywhere; }
+.studio-contact svg { flex-shrink:0; color:var(--gold); }
+.header-contact-bar { max-width:1440px; margin:auto; padding:0 60px; display:flex; align-items:center; justify-content:space-between; gap:16px; border-bottom:1px solid var(--border); }
+.header-contact-bar .studio-contact { font-size:11px; }
+.header-contact-bar>.nav-link { display:flex; align-items:center; gap:8px; flex-shrink:0; }
+.footer-studio .studio-contact { flex-direction:column; gap:0; margin-top:18px; font-size:11px; }
+.contact-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:18px; }
+.consultation-cta .studio-contact { justify-content:center; margin-top:22px; }
+.consultation-cta .contact-actions { justify-content:center; }
+.booking-aside .studio-contact { flex-direction:column; gap:0; margin-top:22px; }
+.contact-section { max-width:900px; margin:auto; text-align:center; }
+.contact-section h2 { margin-bottom:22px; }
+.contact-section .studio-contact, .contact-section .contact-actions { justify-content:center; }
+.contact-section>.text-link { margin-top:30px; }
+@media(max-width:1000px) { .header-contact-bar { padding:0 30px; } }
+@media(max-width:700px) {
+  .header-contact-bar { padding:8px 23px; align-items:flex-start; gap:8px; }
+  .header-contact-bar .studio-contact { flex-direction:column; gap:0; font-size:10px; }
+  .header-contact-bar>.nav-link { font-size:10px; min-height:44px; }
+  .footer-studio { min-width:0; }
+  .footer-studio .studio-contact { font-size:10px; }
+  .contact-section .studio-contact { flex-direction:column; align-items:center; gap:0; }
+}

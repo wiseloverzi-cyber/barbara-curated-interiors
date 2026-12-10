@@ -10,3 +10,9 @@
 - [x] Add official logo to shared navigation/footer and browser icon.
 - [x] Introduce Barbara as CEO on Home and About.
 - [x] Verify updated pages on desktop and mobile; photos and logos load with no horizontal overflow; 12 tests pass.
+
+## Official contact update
+- [x] Confirm contact sources and save the official details; no stored studio settings exist in Lovable Cloud.
+- [x] Add consistent clickable contact details in the shared header/footer and all consultation sections.
+- [x] Add a dedicated Contact Us page matching the existing design.
+- [x] Verify contact links across all six pages at 1280, 950, 390, and 320 pixels; mobile navigation and 12 existing tests pass.

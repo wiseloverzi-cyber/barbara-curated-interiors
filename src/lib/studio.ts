@@ -4,6 +4,12 @@ import kitchen from '@/assets/kitchen.asset.json';
 import logo from '@/assets/barbara-logo.asset.json';
 import ceoPortrait from '@/assets/barbara-ceo-portrait.asset.json';
 import ceoFull from '@/assets/barbara-ceo-full.asset.json';
+export const studioContact = {
+  phone: '+1 513 999 2311',
+  email: 'Barbaragruber07@gmail.com',
+  phoneHref: 'tel:+15139992311',
+  emailHref: 'mailto:Barbaragruber07@gmail.com',
+};
 export const brandImages = { logo: logo.url, ceoPortrait: ceoPortrait.url, ceoFull: ceoFull.url };
 export const images = { living: living.url, bedroom: bedroom.url, kitchen: kitchen.url };
 export const services = [
