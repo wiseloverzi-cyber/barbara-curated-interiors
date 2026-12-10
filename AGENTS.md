@@ -34,3 +34,5 @@ use the editor.
 - Portfolio and services use client-safe curated illustrative data in src/lib/studio.ts until real studio content is supplied.
 - Consultation writes go through a validated server function using insert-only public access; private requests are never publicly readable.
 - Use semantic warm-neutral design tokens in src/styles.css; imagery is referenced through CDN asset pointers.
+
+- Keep the official logo and CEO photographs in client-safe brandImages in src/lib/studio.ts; shared header/footer use the same logo to maintain brand consistency.

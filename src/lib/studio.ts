@@ -1,6 +1,10 @@
 import living from '@/assets/living.asset.json';
 import bedroom from '@/assets/bedroom.asset.json';
 import kitchen from '@/assets/kitchen.asset.json';
+import logo from '@/assets/barbara-logo.asset.json';
+import ceoPortrait from '@/assets/barbara-ceo-portrait.asset.json';
+import ceoFull from '@/assets/barbara-ceo-full.asset.json';
+export const brandImages = { logo: logo.url, ceoPortrait: ceoPortrait.url, ceoFull: ceoFull.url };
 export const images = { living: living.url, bedroom: bedroom.url, kitchen: kitchen.url };
 export const services = [
   { title: 'Residential Interior Design', description: 'Thoughtfully composed homes, designed around the way you live.', image: images.living, benefits: 'A cohesive home · Personal material palettes · Comfort-led layouts' },
