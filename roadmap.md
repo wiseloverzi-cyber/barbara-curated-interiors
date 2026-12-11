@@ -11,6 +11,9 @@
 - [x] Introduce Barbara as CEO on Home and About.
 - [x] Verify updated pages on desktop and mobile; photos and logos load with no horizontal overflow; 12 tests pass.
 
+## Demo testimonials removal
+- [x] Remove the Kind Words demo testimonials section and sample client review labels from the home page.
+
 ## Official contact update
 - [x] Confirm contact sources and save the official details; no stored studio settings exist in Lovable Cloud.
 - [x] Add consistent clickable contact details in the shared header/footer and all consultation sections.
