@@ -33,7 +33,7 @@ use the editor.
 - Shared studio navigation and footer live around Outlet in the root route so every page stays consistent.
 - Portfolio and services use client-safe curated illustrative data in src/lib/studio.ts until real studio content is supplied.
 - Consultation writes go through a validated server function using insert-only public access; private requests are never publicly readable.
-- Use semantic warm-neutral design tokens in src/styles.css; imagery is referenced through CDN asset pointers.
+- Use semantic warm-neutral design tokens in src/styles.css; site imagery lives as optimized WebP files in public/images so it works on any host (Vercel included), not only Lovable hosting.
 
 - Keep the official logo and CEO photographs in client-safe brandImages in src/lib/studio.ts; shared header/footer use the same logo to maintain brand consistency.
 

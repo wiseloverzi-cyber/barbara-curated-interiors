@@ -1,17 +1,11 @@
-import living from '@/assets/living.asset.json';
-import bedroom from '@/assets/bedroom.asset.json';
-import kitchen from '@/assets/kitchen.asset.json';
-import logo from '@/assets/barbara-logo.asset.json';
-import ceoPortrait from '@/assets/barbara-ceo-portrait.asset.json';
-import ceoFull from '@/assets/barbara-ceo-full.asset.json';
 export const studioContact = {
   phone: '+1 513 999 2311',
   email: 'Barbaragruber07@gmail.com',
   phoneHref: 'tel:+15139992311',
   emailHref: 'mailto:Barbaragruber07@gmail.com',
 };
-export const brandImages = { logo: logo.url, ceoPortrait: ceoPortrait.url, ceoFull: ceoFull.url };
-export const images = { living: living.url, bedroom: bedroom.url, kitchen: kitchen.url };
+export const brandImages = { logo: '/images/barbara-logo.webp', ceoPortrait: '/images/barbara-ceo-portrait.webp', ceoFull: '/images/barbara-ceo-full.webp' };
+export const images = { living: '/images/living.webp', bedroom: '/images/bedroom.webp', kitchen: '/images/kitchen.webp' };
 export const services = [
   { title: 'Residential Interior Design', description: 'Thoughtfully composed homes, designed around the way you live.', image: images.living, benefits: 'A cohesive home · Personal material palettes · Comfort-led layouts' },
   { title: 'Commercial Interior Design', description: 'Distinctive environments that express your brand and welcome your customers.', image: images.kitchen, benefits: 'Brand-led concepts · Customer-focused flow · Durable finishes' },
